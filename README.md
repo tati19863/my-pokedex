@@ -1,3 +1,4 @@
+obs: https://cyz.github.io/devdays-pokedex/step.html?step=03-team-builder 
 # 🔴 Pokédex Agent Lab
 
 Projeto base em **Next.js + TypeScript** para o workshop de agentes, com uma Pokédex funcional e espaço preparado para evolução durante as atividades práticas.
